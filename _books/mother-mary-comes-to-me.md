@@ -7,6 +7,7 @@ cover: "assets/img/book_covers/mother_mary.jpg"
 categories: India writing family biography audiobook
 date: 2026-11-08
 started: 2026-11-08
-status: Reading
+finished: 2026-11-27
+status: Finished
 ---
 
