@@ -7,6 +7,7 @@ cover: assets/img/book_covers/the_people_of_the_abyss.jpg
 categories: nonfiction poverty london workhouses slums audiobook
 date: 2026-09-21
 started: 2026-09-21
-status: Reading
+finished: 2026-11-30
+status: Finished
 ---
 
