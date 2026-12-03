@@ -12,7 +12,7 @@ published: true
 
 Today, I will give a talk on the Red advantage in Combat Sports for the [Colour Collective](https://colourcollectiveuk.com/).
 
-You can find the slides [here](https://github.com/tvpollet/Red_colour_collective). Use the arrows to navigate or click on the three lines in the bottom left-hand corner to figure out more options.  The accompanying repository is [here](https://github.com/tvpollet/Red_colour_collective). 
+You can find the slides [here](https://tvpollet.github.io/Red_colour_collective/Red_advantage.html). Use the arrows to navigate or click on the three lines in the bottom left-hand corner to figure out more options.  The accompanying repository is [here](https://github.com/tvpollet/Red_colour_collective). 
 
 It is based on this paper led by Stijn Peperkoorn: [https://doi.org/10.1038/s41598-024-81373-3](https://doi.org/10.1038/s41598-024-81373-3)
 
