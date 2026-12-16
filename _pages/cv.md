@@ -57,15 +57,15 @@ My research focuses on understanding the wealth of **social relationships** peop
 
 Here are what I personally consider to be my five best publications. The full publication list (140+ papers, preprints, and book chapters) is available on the [publications page](/publications/). My ResearcherID is [H-3397-2012](http://www.researcherid.com/rid/H-3397-2012) and my Google Scholar profile is [here](https://scholar.google.nl/citations?user=T2fYknYAAAAJ&hl=nl).
 
-1. Peperkoorn, L.S., Hill, R.A., Barton, R.A. & **Pollet, T.V.** (2024). Meta-analysis of the red advantage in combat sports. *Scientific Reports, 14,* 30822. [doi:10.1038/s41598-024-81373-3](https://doi.org/10.1038/s41598-024-81373-3)
+1. Bilalić, M., Vaci, N., Hönekopp, J. & **Pollet, T.V.** (2026). Studying the best can mislead: Selection bias in expertise research. *Perspectives on Psychological Science.* Advance online publication. [doi:10.1177/17456916261491740](https://doi.org/10.1177/17456916261491740)
 
-2. Stulp, G., Buunk, A.P., Verhulst, S. & **Pollet, T.V.** (2015). Height Is Positively Related to Interpersonal Dominance in Dyadic Interactions. *PLoS ONE, 10,* e0117860. [doi:10.1371/journal.pone.0117860](https://doi.org/10.1371/journal.pone.0117860)
+2. Peperkoorn, L.S., Hill, R.A., Barton, R.A. & **Pollet, T.V.** (2024). Meta-analysis of the red advantage in combat sports. *Scientific Reports, 14,* 30822. [doi:10.1038/s41598-024-81373-3](https://doi.org/10.1038/s41598-024-81373-3)
 
-3. **Pollet, T.V.**, Tybur, J.M., Frankenhuis, W.E.F. & Rickard, I.J. (2014). What can cross-cultural correlations teach us about human nature? *Human Nature, 25,* 419–429. [doi:10.1007/s12110-014-9206-8](https://doi.org/10.1007/s12110-014-9206-8)
+3. Stulp, G., Buunk, A.P., Verhulst, S. & **Pollet, T.V.** (2015). Height Is Positively Related to Interpersonal Dominance in Dyadic Interactions. *PLoS ONE, 10,* e0117860. [doi:10.1371/journal.pone.0117860](https://doi.org/10.1371/journal.pone.0117860)
 
-4. **Pollet, T.V.** & Nettle, D. (2009). Market forces affect patterns of polygyny in Uganda. *Proceedings of the National Academy of Sciences – USA, 106,* 2114–2117. [doi:10.1073/pnas.0810016106](https://doi.org/10.1073/pnas.0810016106)
+4. **Pollet, T.V.**, Tybur, J.M., Frankenhuis, W.E.F. & Rickard, I.J. (2014). What can cross-cultural correlations teach us about human nature? *Human Nature, 25,* 419–429. [doi:10.1007/s12110-014-9206-8](https://doi.org/10.1007/s12110-014-9206-8)
 
-5. **Pollet, T.V.** (2007). Genetic relatedness and sibling relationship characteristics in a modern society. *Evolution and Human Behavior, 28,* 176–185. [doi:10.1016/j.evolhumbehav.2006.10.001](https://doi.org/10.1016/j.evolhumbehav.2006.10.001)
+5. **Pollet, T.V.** & Nettle, D. (2009). Market forces affect patterns of polygyny in Uganda. *Proceedings of the National Academy of Sciences – USA, 106,* 2114–2117. [doi:10.1073/pnas.0810016106](https://doi.org/10.1073/pnas.0810016106)
 
 ---
 
