@@ -50,7 +50,8 @@ These could be good candidates or starting points:
 
 ### Relationships / Jealousy.
 
-
+* It’s not all about her: Men’s mate value and mate retention. [https://doi.org/10.1016/j.paid.2009.03.002](https://doi.org/10.1016/j.paid.2009.03.002) -- requires a large sample of heterosexual women in a committed relationship.
+* [Why do men insult their intimate partners?](https://doi.org/doi:10.1016/j.paid.2006.11.027). This will require sizeable samples of men or women in heterosexual relationships.
 * Forgiveness or breakup: Sex differences in responses to a partner's infidelity [https://doi.org/10.1080/02699930143000202](https://doi.org/10.1080/02699930143000202)
 * Women's sexual strategies: the hidden dimension of extra-pair mating. [https://doi.org/10.1016/S0191-8869(99)00151-8](https://doi.org/10.1016/S0191-8869(99)00151-8) -- Particularly Study 4.
 * Does height relate to Relationship Satisfaction, Jealousy, and Mate Retention in men [https://doi.org/10.1177/147470490900700310](https://doi.org/10.1177/147470490900700310). Only sampled men.
