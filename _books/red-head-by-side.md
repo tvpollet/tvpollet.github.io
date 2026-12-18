@@ -7,7 +7,7 @@ isbn: 9781529112450
 categories: fiction american literature literary-fiction baltimore estrangement eviction audiobook
 date: 2026-12-11
 started: 2026-12-11
-finished: started: 2026-12-17
+finished: 2026-12-17
 status: Finished
 ---
 
